@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Aidano da Silva Filho
 
-<!--
-**AidanoFilho/aidanofilho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Analista de Dados Júnior** com forte base quantitativa e experiência em análise de performance, visualização de dados e automação de relatórios.
 
-Here are some ideas to get you started:
+Atuei na **Globo**, apoiando áreas de negócio por meio de dashboards em **Power BI** e **Looker Studio**, utilizando dados estruturados em **BigQuery**. Tenho experiência prática com **Python** para análise e automação de dados e venho desenvolvendo minhas habilidades em **SQL (nível básico)** por meio de estudos e projetos práticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco consolidar minha atuação como **Analista de Dados**, transformando dados em insights claros e acionáveis para apoiar a tomada de decisão.
+
+---
+
+## 🧰 Tecnologias & Ferramentas
+- **Python** (análise e automação)
+- **SQL** (nível básico)
+- **BigQuery**
+- **Power BI**
+- **Looker Studio**
+- **Excel**
+
+---
+
+## 📊 Projetos em Destaque
+- 📈 **Análise de Vendas por Produto (BigQuery + SQL)**  
+  Análise de faturamento e comportamento de vendas utilizando dados públicos no BigQuery.
+
+- 📊 **Análise de Clientes Ativos e Ticket Médio (BigQuery + SQL)**  
+  Cálculo de métricas de negócio utilizando JOINs e agregações.
+
+👉 Mais detalhes nos repositórios abaixo ⬇️
+
+---
+
+## 🎓 Formação
+- **Engenharia de Produção** — CEFET/RJ  
+- **Mestrado em Engenharia Nuclear** — UFRJ  
+- **Bacharelado em Física** — UERJ  
+
+---
+
+## 🌱 Em aprendizado contínuo
+Atualmente focado em:
+- SQL aplicado à análise de dados  
+- BigQuery  
+- Boas práticas de análise e storytelling com dados  
+
+---
+
+## 📫 Contato
+- 💼 LinkedIn: https://www.linkedin.com/in/aidanofilho  
+- 📧 Email: aidanofilho@hotmail.com  
+
+---
+
+⭐ Sinta-se à vontade para explorar os repositórios e acompanhar minha evolução!
