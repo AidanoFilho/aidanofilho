@@ -19,13 +19,14 @@ Busco consolidar minha atuação como **Analista de Dados**, transformando dados
 ---
 
 ## 📊 Projetos em Destaque
-- 📈 **Análise de Vendas por Produto (BigQuery + SQL)**  
-  Análise de faturamento e comportamento de vendas utilizando dados públicos no BigQuery.
+- 📈 **Colégio Império — Análise de Notas & PAM**  
+  Projeto de análise de desempenho acadêmico com foco em notas, PAM (Percepção do Aluno da Matéria) e metas de negócio.
 
-- 📊 **Análise de Clientes Ativos e Ticket Médio (BigQuery + SQL)**  
-  Cálculo de métricas de negócio utilizando JOINs e agregações.
+- 📊 **Python Insights — Análise de Cancelamento de Clientes (Churn)**  
+  Análise dos principais fatores de cancelamento e propostas de ações para retenção.
 
 👉 Mais detalhes nos repositórios abaixo ⬇️
+https://github.com/AidanoFilho/data-analytics-portfolio
 
 ---
 
