@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Aidano da Silva Filho
 
-🎯 **Analista de Dados Júnior** com forte base quantitativa e experiência em análise de performance, visualização de dados e automação de relatórios.
+🎯 **Analista de Dados** com forte base quantitativa e experiência em análise de performance, visualização de dados e automação de relatórios.
 
 Atuei na **Globo**, apoiando áreas de negócio por meio de dashboards em **Power BI** e **Looker Studio**, utilizando dados estruturados em **BigQuery**. Tenho experiência prática com **Python** para análise e automação de dados e venho desenvolvendo minhas habilidades em **SQL (nível básico)** por meio de estudos e projetos práticos.
 
